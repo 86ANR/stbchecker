@@ -1,0 +1,6 @@
+{
+  "name": "STB/Portal Checker",
+  "description": "Manual STB portal and MAC subscription validator with recent connection history, category/content browser, integrated HTML5 video player, and session logs.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
